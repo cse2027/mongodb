@@ -1,0 +1,9 @@
+{
+  "name": "pdf-upload-vercel",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "googleapis": "^144.0.0"
+  }
+}
